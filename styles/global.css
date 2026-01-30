@@ -45,3 +45,8 @@ a:hover {
 .bg-surface-color {
     background-color: var(--surface-color);
 }
+
+/* Restaurar espaçamento legível para parágrafos (reset remove margens padrão) */
+p {
+    line-height: 1.6;
+}
